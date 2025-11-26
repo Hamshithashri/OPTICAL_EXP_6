@@ -67,25 +67,14 @@ The system includes:
 ---
 
 ## Tabulation
+![WhatsApp Image 2025-11-26 at 16 38 11_4b4a2fb1](https://github.com/user-attachments/assets/5416ac12-fe86-4263-8ca5-edc63bf02d5c)
 
-**Transmission Analysis Across Fiber Lengths**
 
-| S.No | Fiber Length (km) | Optical Power (Watts) | Optical Power (dBm) | Max Q Factor | Min BER | Eye Height | Decision Instant (Max Q / Min BER) |
-|------|-------------------|------------------------|----------------------|--------------|---------|-------------|-------------------------------------|
-|      |                   |                        |                      |              |         |             |                                     |
-|      |                   |                        |                      |              |         |             |                                     |
-|      |                   |                        |                      |              |         |             |                                     |
-|      |                   |                        |                      |              |         |             |                                     |
-|      |                   |                        |                      |              |         |             |                                     |
-
----
 
 ## Graphs
 
-*(Insert plots of Optical Power, Q Factor, and BER vs. Fiber Length here)*
+![WhatsApp Image 2025-11-26 at 16 38 27_e59e6ee6](https://github.com/user-attachments/assets/5351900c-5646-4f61-bb1b-f5ec6d4e8500)
 
----
 
 ## RESULT
-
-*(Summarize key findings from simulation and analysis)*
+Thus , the simulation of optical communication system was done.
